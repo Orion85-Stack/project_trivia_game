@@ -1,0 +1,7 @@
+1. Components to game:
+    - set of questions that are randomly selected - dict
+    - set of answers to questions and store them
+    - user try to guess the answer
+    - should set a limit on amount of times to answer
+    - should be able to keep track of number of tries / wins
+    - if user guesses correctly all of them, then should win, if not, then lose
